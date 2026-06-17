@@ -1,0 +1,33 @@
+# Logs
+*.log
+*.log*
+*.cmd
+
+# Innovus / Genus databases
+*.enc
+*.enc.dat
+
+# Binary files
+*.bin
+*.db
+*.gz
+*.rcdb
+
+# Temporary directories
+working/
+results/
+logfiles/
+timingReports/
+innovus_temp_*
+genus_temp_*
+
+# Reports generated during runs (optional)
+summaryReport/
+
+# Backup files
+*.bak
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
